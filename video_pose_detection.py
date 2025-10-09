@@ -410,12 +410,12 @@ def validate_video_file(file_path):
         raise ValueError(f"Video file has no frames: {file_path}")
     
     if fps <= 0:
-        print(f"⚠️ Warning: Video has invalid FPS: {fps}")
+        print(f" Warning: Video has invalid FPS: {fps}")
     
     if width <= 0 or height <= 0:
         raise ValueError(f"Video has invalid dimensions: {width}x{height}")
     
-    print(f"✅ Video validation passed: {frame_count} frames, {width}x{height}, {fps:.1f} FPS")
+    print(f" Video validation passed: {frame_count} frames, {width}x{height}, {fps:.1f} FPS")
     return True
 
 

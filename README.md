@@ -39,6 +39,7 @@
 ## Структура проекта
 
 project/
+
 ├── video_pose_detection.py    # Улучшеный модуль для видео 
 
 ├── gesture_light_control.py   # Основной модуль управления
